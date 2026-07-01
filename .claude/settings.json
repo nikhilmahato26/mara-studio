@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find /private/tmp/claude-501 /tmp /var/folders -maxdepth 4 -type f \\\\\\( -iname '*.png' -o -iname '*.jpg' -o -iname '*.jpeg' -o -iname '*.webp' \\\\\\) -newermt '2026-07-01 15:00' 2>/dev/null | head; echo \"--- Downloads any mara/logo named ---\"; find /Users/nikhil/Downloads -maxdepth 3 -type f \\\\\\( -iname '*logo*' -o -iname '*mara*' \\\\\\) 2>/dev/null | head)",
+      "Read(//private/var/folders/**)"
+    ]
+  }
+}
