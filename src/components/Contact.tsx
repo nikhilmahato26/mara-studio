@@ -78,7 +78,7 @@ export default function Contact() {
             <div className="overflow-hidden rounded-3xl gold-border shadow-soft">
               <iframe
                 title="MaRa Studio11 location"
-                src="https://www.google.com/maps?q=Koyambedu,Chennai,600107&output=embed"
+                src="https://www.google.com/maps?q=MaRa+Studio11,13.0664638,80.188746&output=embed"
                 width="100%"
                 height="260"
                 style={{ border: 0 }}

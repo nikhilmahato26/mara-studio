@@ -10,7 +10,7 @@ export const BUSINESS = {
     line3: 'Chennai – 600107',
   },
   instagram: 'https://instagram.com/marastudio11',
-  maps: 'https://www.google.com/maps/search/?api=1&query=Koyambedu+Chennai+600107',
+  maps: 'https://maps.app.goo.gl/9mY3a1CgVXGEagte8',
 }
 
 const waNumber = '918056570060'
